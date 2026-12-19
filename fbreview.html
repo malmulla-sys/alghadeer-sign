@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>إبداء الرأي — مجموعة الغدير</title>
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#1f5c3f">
+<meta name="theme-color" content="#590a0f">
 <style>
 @font-face{font-family:'Tajawal';font-weight:400;font-display:swap;src:url(/fonts/tajawal-400-arabic.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+200C-200E,U+FB50-FDFF,U+FE70-FEFC}
 @font-face{font-family:'Tajawal';font-weight:400;font-display:swap;src:url(/fonts/tajawal-400-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F}
@@ -14,75 +14,77 @@
 @font-face{font-family:'Tajawal';font-weight:800;font-display:swap;src:url(/fonts/tajawal-800-arabic.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+200C-200E,U+FB50-FDFF,U+FE70-FEFC}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
-:root{--g:#1f5c3f;--g2:#2f7d55;--gt:#e3f3e9;--bg:#f3f1ea;--card:#fff;--text:#23302a;--muted:#6b7871;--line:#e1e5e2;--gold:#9a6b00;--goldt:#fff8e6;--red:#b5523b;--redt:#fbece8}
+:root{--m:#590a0f;--c:#b91547;--ct:#f9eaef;--bg:#f5f3f1;--card:#fff;--text:#2a1d1f;--muted:#7a6d6f;--line:#e8e1e2;--gold:#8a6d1d;--goldt:#fbf6ea}
 body{margin:0;background:var(--bg);font-family:'Tajawal',Tahoma,Arial,sans-serif;color:var(--text);-webkit-text-size-adjust:100%;font-size:15px}
 button,input,textarea{font-family:inherit;font-size:inherit;color:inherit}
-.hero{background:linear-gradient(135deg,var(--g),var(--g2));color:#fff;padding:calc(22px + env(safe-area-inset-top,0px)) 20px 46px;text-align:center}
-.hero img{height:46px;display:block;margin:0 auto 8px}
-.hero .org{font-size:13px;opacity:.85;font-weight:700}
-.hero h1{margin:6px 0 4px;font-size:21px;font-weight:800;line-height:1.5}
-.hero p{margin:0;opacity:.85;font-size:13.5px}
-.wrap{max-width:600px;margin:-28px auto 0;padding:0 14px 120px}
-.hi{background:var(--card);border-radius:16px;padding:14px 16px;box-shadow:0 4px 16px #0000000f;font-size:14px;line-height:1.85}
-.prog{margin:14px 2px 12px;font-size:13px;color:var(--muted);display:flex;align-items:center;gap:10px}
-.bar{flex:1;height:7px;background:#dde3df;border-radius:7px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--g2);transition:width .3s}
-.card{background:var(--card);border-radius:16px;padding:16px;margin-bottom:14px;box-shadow:0 2px 10px #0000000d;border-top:4px solid transparent}
-.card.done{border-top-color:var(--g2)}
-.card h2{margin:0 0 8px;font-size:17px;color:var(--g);display:flex;align-items:center;gap:8px}
-.card h2 .chk{margin-inline-start:auto;font-size:13px;color:var(--g2);font-weight:700}
-.txt{font-size:15px;line-height:1.95;white-space:pre-line}
-.acts{display:flex;gap:8px;margin-top:12px}
-.acts button{flex:1;border:1px solid #d6dcd8;background:#f8faf9;border-radius:11px;padding:10px 0;font-size:13.5px;color:#33443b;cursor:pointer}
-.acts button.on{background:var(--gt);border-color:var(--g2);color:var(--g);font-weight:800}
-.acts button.on.n{background:var(--goldt);border-color:#e6c46e;color:var(--gold)}
-textarea,input[type=text]{width:100%;border:1px solid #d6dcd8;border-radius:11px;padding:10px 12px;background:#fbfcfb;line-height:1.8;resize:vertical;outline:none}
-textarea:focus,input[type=text]:focus{border-color:var(--g2);background:#fff}
+.hero{background:#fff;border-bottom:4px solid var(--c);padding:calc(20px + env(safe-area-inset-top,0px)) 20px 22px;text-align:center}
+.hero img{max-width:260px;width:72%;display:block;margin:0 auto 14px}
+.hero h1{margin:0 0 4px;font-size:20px;font-weight:800;line-height:1.55;color:var(--m)}
+.hero p{margin:0;color:var(--muted);font-size:13.5px;font-weight:700}
+.wrap{max-width:620px;margin:16px auto 0;padding:0 14px 120px}
+.hi{background:var(--card);border-radius:12px;padding:16px 18px;border:1px solid var(--line);font-size:14.5px;line-height:1.95}
+.hi .sal{font-weight:800;color:var(--m);margin-bottom:4px}
+.prog{margin:14px 2px 12px;font-size:13px;color:var(--muted);display:flex;align-items:center;gap:10px;font-weight:700}
+.bar{flex:1;height:6px;background:#e7dfe0;border-radius:6px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--c);transition:width .3s}
+.grp{margin:22px 2px 10px;font-size:15px;font-weight:800;color:var(--m);border-bottom:1px solid var(--line);padding-bottom:6px}
+.card{background:var(--card);border-radius:12px;padding:16px 18px;margin-bottom:12px;border:1px solid var(--line);border-inline-start:4px solid var(--line)}
+.card.done{border-inline-start-color:var(--c)}
+.card h2{margin:0 0 10px;font-size:16.5px;color:var(--m);display:flex;align-items:baseline;gap:8px}
+.card h2 .no{color:var(--c);font-weight:800}
+.card h2 .chk{margin-inline-start:auto;font-size:12px;color:var(--c);font-weight:700}
+.txt{font-size:15px;line-height:2;white-space:pre-line;text-align:justify}
+.acts{display:flex;gap:8px;margin-top:14px}
+.acts button{flex:1;border:1px solid #d9cfd1;background:#fff;border-radius:8px;padding:9px 0;font-size:13.5px;font-weight:700;color:#4a3a3d;cursor:pointer}
+.acts button.on{background:var(--m);border-color:var(--m);color:#fff}
+.acts button.on.n{background:var(--goldt);border-color:#d9c48f;color:var(--gold)}
+textarea,input[type=text]{width:100%;border:1px solid #d9cfd1;border-radius:8px;padding:10px 12px;background:#fcfbfb;line-height:1.85;resize:vertical;outline:none}
+textarea:focus,input[type=text]:focus{border-color:var(--c);background:#fff}
 .box{margin-top:10px}
 .box label{display:block;font-size:12.5px;color:var(--muted);margin-bottom:4px;font-weight:700}
-.item{padding:10px 0;border-bottom:1px dashed var(--line)}
+.item{padding:11px 0;border-bottom:1px solid var(--line)}
 .item:last-of-type{border-bottom:0}
-.row{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:15px;line-height:1.7}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:15px;line-height:1.75}
 .row .t{flex:1}
-.item.del .t{text-decoration:line-through;color:#a3aca7}
-.ic{display:flex;gap:6px;flex-shrink:0}
-.ic button{width:36px;height:36px;border-radius:10px;border:1px solid transparent;background:#f1f4f2;cursor:pointer;font-size:15px;display:grid;place-items:center;padding:0}
-.ic button.on{background:var(--gt);border-color:var(--g2)}
-.ic button.on.x{background:var(--redt);border-color:var(--red)}
-.ic button.on.e{background:var(--goldt);border-color:#e6c46e}
+.row .t b{color:var(--c);margin-inline-end:6px}
+.item.del .t{text-decoration:line-through;color:#a99da0}
+.ic{display:flex;gap:5px;flex-shrink:0}
+.ic button{border:1px solid #d9cfd1;background:#fff;border-radius:7px;padding:5px 9px;cursor:pointer;font-size:12.5px;font-weight:700;color:#4a3a3d}
+.ic button.on{background:var(--m);border-color:var(--m);color:#fff}
+.ic button.on.x{background:#8f2a1f;border-color:#8f2a1f}
+.ic button.on.e{background:var(--goldt);border-color:#d9c48f;color:var(--gold)}
 .item .box{margin-top:8px}
 .added{display:flex;gap:8px;align-items:center;margin-top:8px}
 .added input{flex:1}
-.added button{border:0;background:var(--redt);color:var(--red);border-radius:10px;width:36px;height:36px;cursor:pointer}
-.addbtn{margin-top:10px;background:none;border:1px dashed var(--g2);color:var(--g2);border-radius:11px;padding:9px 12px;font-weight:800;cursor:pointer;width:100%}
-.secnote{margin-top:10px;background:none;border:0;color:var(--muted);font-size:13px;cursor:pointer;padding:4px 0}
-.badge{display:inline-block;font-size:12px;padding:2px 10px;border-radius:20px;color:#fff;font-weight:700}
+.added button{border:1px solid #e3c8c4;background:#fff;color:#8f2a1f;border-radius:8px;padding:8px 10px;cursor:pointer;font-weight:700;font-size:12.5px}
+.addbtn{margin-top:12px;background:#fff;border:1px dashed var(--c);color:var(--c);border-radius:8px;padding:9px 12px;font-weight:800;cursor:pointer;width:100%}
+.secnote{margin-top:10px;background:none;border:0;color:var(--muted);font-size:13px;cursor:pointer;padding:4px 0;font-weight:700;text-decoration:underline}
 .send{position:fixed;inset-inline:0;bottom:0;background:linear-gradient(transparent,var(--bg) 30%);padding:18px 14px calc(14px + env(safe-area-inset-bottom,0px))}
-.send .in{max-width:600px;margin:0 auto;display:flex;gap:10px;align-items:center}
-.send button{flex:1;background:var(--g);color:#fff;border:0;border-radius:14px;padding:15px;font-size:16px;font-weight:800;cursor:pointer;box-shadow:0 6px 18px #1f5c3f40}
+.send .in{max-width:620px;margin:0 auto;display:flex;gap:10px;align-items:center}
+.send button{flex:1;background:var(--m);color:#fff;border:0;border-radius:10px;padding:15px;font-size:16px;font-weight:800;cursor:pointer;box-shadow:0 6px 18px #590a0f40}
 .send button:disabled{opacity:.6}
 .saved{font-size:12px;color:var(--muted);min-width:72px;text-align:center}
 .msg{text-align:center;padding:60px 20px;font-size:16px;line-height:2}
-.msg .big{font-size:48px}
-.toast{position:fixed;top:16px;inset-inline:16px;max-width:420px;margin:0 auto;background:#23302a;color:#fff;border-radius:12px;padding:12px 16px;text-align:center;z-index:9;font-size:14px}
+.toast{position:fixed;top:16px;inset-inline:16px;max-width:420px;margin:0 auto;background:var(--m);color:#fff;border-radius:10px;padding:12px 16px;text-align:center;z-index:9;font-size:14px}
 .pv{background:#fff3cd;color:#7a5a00;text-align:center;padding:8px;font-size:13px;font-weight:700}
 </style>
 </head>
 <body>
 <div id="pv" class="pv" hidden>👁 معاينة — هكذا يرى الموظف الصفحة، والإرسال معطّل</div>
 <div class="hero">
-  <img src="/group_logo_white.png" alt="" onerror="this.remove()">
-  <div class="org" id="org"></div>
+  <img src="/poultry_logo.png" alt="مزارع الغدير للدواجن" onerror="this.remove()">
+  <div id="org" hidden></div>
   <h1 id="title">…</h1>
   <p id="sub"></p>
 </div>
 <div class="wrap" id="app"><div class="msg">⏳ جارٍ التحميل…</div></div>
-<div class="send" id="sendbar" hidden><div class="in"><span class="saved" id="saved"></span><button id="sendbtn">📤 إرسال رأيي</button></div></div>
+<div class="send" id="sendbar" hidden><div class="in"><span class="saved" id="saved"></span><button id="sendbtn">إرسال الرأي</button></div></div>
 <script>
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const $ = id => document.getElementById(id);
 const PREVIEW = window.FB_PREVIEW || null;
 const TOKEN = PREVIEW ? "" : (location.pathname.split("/fb/")[1] || new URLSearchParams(location.search).get("t") || "").replace(/[^A-Za-z0-9_-]/g, "");
 const API = "/api/fbreview";
+const ORD = ["أولاً:", "ثانياً:", "ثالثاً:", "رابعاً:", "خامساً:", "سادساً:", "سابعاً:", "ثامناً:", "تاسعاً:", "عاشراً:", "حادي عشر:", "ثاني عشر:"];
 let D = null, A = {s:{}, i:{}, add:{}, general:""}, LOCKED = false, timer = null;
 
 function toast(t){ const d = document.createElement("div"); d.className = "toast"; d.textContent = t; document.body.appendChild(d); setTimeout(() => d.remove(), 2600); }
@@ -98,7 +100,7 @@ async function load(){
     else { try{ const l = JSON.parse(localStorage.getItem("fb_" + TOKEN) || "null"); if(l) A = l; }catch(e){} }
     LOCKED = D.status !== "open";
     render();
-  }catch(e){ $("app").innerHTML = `<div class="msg"><div class="big">⚠️</div>${esc(e.message)}</div>`; }
+  }catch(e){ $("app").innerHTML = `<div class="msg">${esc(e.message)}</div>`; }
 }
 
 function sec(k){ return A.s[k] || (A.s[k] = {}); }
@@ -117,14 +119,14 @@ function render(){
   $("title").textContent = doc.title || "";
   $("sub").textContent = doc.subtitle || "";
   if(LOCKED){
-    $("app").innerHTML = `<div class="hi msg" style="padding:40px 20px"><div class="big">✅</div>شكراً <b>${esc(D.name)}</b>، وصلنا رأيك${D.submitted_at ? " (" + esc(D.submitted_at) + ")" : ""}.<br><span style="color:var(--muted);font-size:14px">إن احتجت تعديله تواصل معنا ليُعاد فتح الرابط.</span></div>`;
+    $("app").innerHTML = `<div class="hi msg" style="padding:40px 20px"><div class="sal">${esc(D.salute || D.name || "")}</div>نشكر لكم تعاونكم، وقد تم استلام مرئياتكم${D.submitted_at ? " بتاريخ " + esc(D.submitted_at) : ""}.<br><span style="color:var(--muted);font-size:14px">في حال الرغبة في تعديلها نأمل التواصل معنا لإعادة فتح الرابط.</span></div>`;
     $("sendbar").hidden = true; return;
   }
   const secs = doc.sections || [];
-  let h = `<div class="hi">أهلاً <b>${esc(D.name || "")}</b> 👋<br>${esc(doc.intro || "نرجو قراءة المستند وإبداء رأيك في كل قسم: وافق، أو اقترح صياغة، أو أضف ما تراه مناسباً.")}${D.deadline ? `<br><b>آخر موعد:</b> ${esc(D.deadline)}` : ""}</div>
+  let h = `<div class="hi"><div class="sal">${esc(D.salute || D.name || "")}</div>${esc(doc.intro || "")}${D.deadline ? `<br><b>آخر موعد:</b> ${esc(D.deadline)}` : ""}</div>
     <div class="prog"><span id="pt"></span><div class="bar"><i id="pb"></i></div></div>`;
-  for(const s of secs) h += s.items ? listCard(s) : textCard(s);
-  h += `<div class="card"><h2>🗒️ مرئيات عامة</h2><div class="txt" style="color:var(--muted);font-size:14px">أي رأي أو اقتراح على المستند كاملاً</div>
+  secs.forEach((s, i) => { s._no = ORD[i] || (i + 1) + "."; if(s.group) h += `<div class="grp">${esc(s.group)}</div>`; h += s.items ? listCard(s) : textCard(s); });
+  h += `<div class="card"><h2><span class="no">${ORD[secs.length] || ""}</span> مرئيات عامة</h2><div class="txt" style="color:var(--muted);font-size:14px">أي رأي أو اقتراح على المستند بشكل عام</div>
     <div class="box"><textarea id="general" rows="4" placeholder="اكتب مرئياتك هنا…">${esc(A.general || "")}</textarea></div></div>`;
   $("app").innerHTML = h;
   $("sendbar").hidden = false;
@@ -133,12 +135,12 @@ function render(){
 
 function textCard(s){
   const a = A.s[s.key] || {};
-  return `<div class="card" data-sec="${esc(s.key)}"><h2>${esc(s.icon || "📄")} ${esc(s.title)}<span class="chk"></span></h2>
+  return `<div class="card" data-sec="${esc(s.key)}"><h2><span class="no">${esc(s._no)}</span> ${esc(s.title)}<span class="chk"></span></h2>
     <div class="txt">${esc(s.text)}</div>
     <div class="acts">
-      <button data-v="ok" class="${a.v === "ok" ? "on" : ""}">👍 موافق</button>
-      <button data-v="edit" class="${a.v === "edit" ? "on" : ""}">✏️ اقترح صياغة</button>
-      <button data-v="note" class="n ${a.v === "note" || (a.note && a.v !== "edit") ? "on" : ""}">💬 ملاحظة</button>
+      <button data-v="ok" class="${a.v === "ok" ? "on" : ""}">موافق</button>
+      <button data-v="edit" class="${a.v === "edit" ? "on" : ""}">اقتراح صياغة</button>
+      <button data-v="note" class="n ${a.v === "note" || (a.note && a.v !== "edit") ? "on" : ""}">ملاحظة</button>
     </div>
     <div class="box" data-box="edit" ${a.v === "edit" ? "" : "hidden"}><label>صياغتك المقترحة</label><textarea rows="4" data-f="text">${esc(a.text ?? s.text)}</textarea></div>
     <div class="box" data-box="note" ${a.note || a.v === "note" ? "" : "hidden"}><label>ملاحظتك</label><textarea rows="3" data-f="note" placeholder="اكتب ملاحظتك…">${esc(a.note || "")}</textarea></div>
@@ -147,22 +149,22 @@ function textCard(s){
 
 function listCard(s){
   const a = A.s[s.key] || {};
-  const head = s.color ? `<span class="badge" style="background:${esc(s.color)}">${esc(s.icon || "")} ${esc(s.title)}</span>` : `${esc(s.icon || "📋")} ${esc(s.title)}`;
+  const head = `<span class="no">${esc(s._no)}</span> ${esc(s.title)}`;
   let h = `<div class="card" data-sec="${esc(s.key)}" data-list="1"><h2>${head}<span class="chk"></span></h2>`;
   if(s.text) h += `<div class="txt" style="color:var(--muted);font-size:14px;margin-bottom:4px">${esc(s.text)}</div>`;
-  for(const it of s.items){
+  s.items.forEach((it, n) => {
     const x = A.i[it.id] || {};
-    h += `<div class="item ${x.v === "del" ? "del" : ""}" data-item="${esc(it.id)}"><div class="row"><span class="t">${esc(it.text)}</span>
-      <span class="ic"><button data-v="ok" title="موافق" class="${x.v === "ok" ? "on" : ""}">👍</button><button data-v="edit" title="اقترح صياغة" class="e ${x.v === "edit" ? "on" : ""}">✏️</button><button data-v="del" title="يُحذف" class="x ${x.v === "del" ? "on" : ""}">✖</button></span></div>
+    h += `<div class="item ${x.v === "del" ? "del" : ""}" data-item="${esc(it.id)}"><div class="row"><span class="t"><b>${n + 1}.</b>${esc(it.text)}</span>
+      <span class="ic"><button data-v="ok" class="${x.v === "ok" ? "on" : ""}">موافق</button><button data-v="edit" class="e ${x.v === "edit" ? "on" : ""}">تعديل</button><button data-v="del" class="x ${x.v === "del" ? "on" : ""}">حذف</button></span></div>
       <div class="box" ${x.v === "edit" ? "" : "hidden"}><input type="text" data-f="itext" value="${esc(x.text ?? it.text)}"></div></div>`;
-  }
+  });
   h += `<div data-adds>${(A.add[s.key] || []).map((v, i) => addRow(v, i)).join("")}</div>
-    <button class="addbtn" data-add>＋ أضف ${esc(s.add_label || "بنداً")}</button>
-    <button class="secnote" data-snote>💬 ملاحظة على القسم</button>
+    <button class="addbtn" data-add>+ إضافة ${esc(s.add_label || "بند")}</button>
+    <button class="secnote" data-snote>إضافة ملاحظة على هذا القسم</button>
     <div class="box" data-box="note" ${a.note ? "" : "hidden"}><textarea rows="3" data-f="note" placeholder="ملاحظتك على هذا القسم…">${esc(a.note || "")}</textarea></div></div>`;
   return h;
 }
-const addRow = (v, i) => `<div class="added"><input type="text" data-addi="${i}" value="${esc(v)}" placeholder="اكتب البند الجديد…"><button data-rm="${i}" title="حذف">✕</button></div>`;
+const addRow = (v, i) => `<div class="added"><input type="text" data-addi="${i}" value="${esc(v)}" placeholder="اكتب البند الجديد…"><button data-rm="${i}">إزالة</button></div>`;
 
 function bind(){
   document.querySelectorAll(".card[data-sec]").forEach(card => {
@@ -213,8 +215,8 @@ function syncActs(card, a){
 function progress(){
   const secs = (D.doc || {}).sections || [];
   let n = 0;
-  for(const s of secs){ const t = touched(s); n += t; const c = document.querySelector(`.card[data-sec="${CSS.escape(s.key)}"]`); if(c){ c.classList.toggle("done", t); c.querySelector(".chk").textContent = t ? "✓ تم" : ""; } }
-  $("pt").textContent = `تقدّمك: ${n} من ${secs.length}`;
+  for(const s of secs){ const t = touched(s); n += t; const c = document.querySelector(`.card[data-sec="${CSS.escape(s.key)}"]`); if(c){ c.classList.toggle("done", t); c.querySelector(".chk").textContent = t ? "تمت المراجعة" : ""; } }
+  $("pt").textContent = `تمت مراجعة ${n} من ${secs.length}`;
   $("pb").style.width = (secs.length ? n / secs.length * 100 : 0) + "%";
 }
 
@@ -230,14 +232,14 @@ async function post(a){
   const j = await r.json(); if(!j.ok) throw new Error(j.error || "تعذّر الحفظ"); return j;
 }
 async function save(){
-  try{ await post("save"); $("saved").textContent = "✓ حُفظ"; }
-  catch(e){ $("saved").textContent = "⚠️ لم يُحفظ"; }
+  try{ await post("save"); $("saved").textContent = "تم الحفظ"; }
+  catch(e){ $("saved").textContent = "لم يُحفظ"; }
 }
 async function submit(){
   if(PREVIEW){ toast("معاينة — الإرسال معطّل"); return; }
   const secs = (D.doc || {}).sections || [];
   const left = secs.filter(s => !touched(s)).length;
-  if(!confirm(left ? `بقي ${left} قسم بلا رأي. إرسال رأيك الآن؟ لن تستطيع التعديل بعد الإرسال.` : "إرسال رأيك الآن؟ لن تستطيع التعديل بعد الإرسال.")) return;
+  if(!confirm(left ? `لم تتم مراجعة ${left} من الأقسام. هل ترغبون في الإرسال الآن؟ لا يمكن التعديل بعد الإرسال.` : "هل ترغبون في إرسال المرئيات الآن؟ لا يمكن التعديل بعد الإرسال.")) return;
   clearTimeout(timer);
   $("sendbtn").disabled = true;
   try{ const j = await post("submit"); D.status = "submitted"; D.submitted_at = j.submitted_at; LOCKED = true; try{ localStorage.removeItem("fb_" + TOKEN); }catch(e){} render(); window.scrollTo(0, 0); }

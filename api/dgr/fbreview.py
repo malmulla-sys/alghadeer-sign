@@ -127,7 +127,7 @@ class handler(BaseHTTPRequestHandler):
                 if not d:
                     return self._out(404, {'ok': False, 'error': 'الرابط غير صالح أو انتهت مدته'})
                 return self._out(200, {'ok': True, 'data': {
-                    'name': d.get('name'), 'doc': d.get('doc'), 'status': d.get('status'),
+                    'name': d.get('name'), 'salute': d.get('salute', ''), 'doc': d.get('doc'), 'status': d.get('status'),
                     'answers': d.get('answers'), 'saved_at': d.get('saved_at'),
                     'submitted_at': d.get('submitted_at'), 'deadline': d.get('deadline', '')}})
             if not self._bot():
@@ -185,7 +185,7 @@ class handler(BaseHTTPRequestHandler):
                     return self._out(400, {'ok': False})
                 old = _get(b.get('token')) if b.get('token') else None
                 d = {'token': old['token'] if old else secrets.token_urlsafe(18),
-                     'name': _c(b.get('name'), 80), 'doc': doc, 'deadline': _c(b.get('deadline'), 40),
+                     'name': _c(b.get('name'), 80), 'salute': _c(b.get('salute'), 120), 'doc': doc, 'deadline': _c(b.get('deadline'), 40),
                      'status': 'open', 'created': (old or {}).get('created') or _now()}
                 if old and old.get('status') == 'open' and old.get('answers'):
                     d['answers'] = _answers(old['answers'], d)

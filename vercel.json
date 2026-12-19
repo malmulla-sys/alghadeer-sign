@@ -51,6 +51,10 @@
       "use": "@vercel/static"
     },
     {
+      "src": "poultry_logo.png",
+      "use": "@vercel/static"
+    },
+    {
       "src": "ping.html",
       "use": "@vercel/static"
     }
@@ -66,6 +70,10 @@
       "headers": {
         "Cache-Control": "public, max-age=31536000, immutable"
       }
+    },
+    {
+      "src": "/poultry_logo.png",
+      "dest": "/poultry_logo.png"
     },
     {
       "src": "/group_logo_white.png",
