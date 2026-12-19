@@ -21,6 +21,8 @@ button,input,textarea{font-family:inherit;font-size:inherit;color:inherit}
 .hero img{max-width:260px;width:72%;display:block;margin:0 auto 14px}
 .hero h1{margin:0 0 4px;font-size:20px;font-weight:800;line-height:1.55;color:var(--m)}
 .hero p{margin:0;color:var(--muted);font-size:13.5px;font-weight:700}
+.award{background:var(--m);color:#fff;display:flex;align-items:center;justify-content:center;gap:12px;padding:9px 16px;font-size:13px;font-weight:700}
+.award img{height:46px;width:auto}
 .wrap{max-width:620px;margin:16px auto 0;padding:0 14px 120px}
 .hi{background:var(--card);border-radius:12px;padding:16px 18px;border:1px solid var(--line);font-size:14.5px;line-height:1.95}
 .hi .sal{font-weight:800;color:var(--m);margin-bottom:4px}
@@ -76,6 +78,7 @@ textarea:focus,input[type=text]:focus{border-color:var(--c);background:#fff}
   <h1 id="title">…</h1>
   <p id="sub"></p>
 </div>
+<div class="award" id="award" hidden><img id="awimg" alt=""><span id="awtxt"></span></div>
 <div class="wrap" id="app"><div class="msg">⏳ جارٍ التحميل…</div></div>
 <div class="send" id="sendbar" hidden><div class="in"><span class="saved" id="saved"></span><button id="sendbtn">إرسال الرأي</button></div></div>
 <script>
@@ -118,6 +121,8 @@ function render(){
   $("org").textContent = doc.org || "";
   $("title").textContent = doc.title || "";
   $("sub").textContent = doc.subtitle || "";
+  if(doc.badge && doc.badge.text){ $("award").hidden = false; $("awtxt").textContent = doc.badge.text;
+    if(doc.badge.logo){ $("awimg").src = doc.badge.logo; } else { $("awimg").remove(); } }
   if(LOCKED){
     $("app").innerHTML = `<div class="hi msg" style="padding:40px 20px"><div class="sal">${esc(D.salute || D.name || "")}</div>نشكر لكم تعاونكم، وقد تم استلام مرئياتكم${D.submitted_at ? " بتاريخ " + esc(D.submitted_at) : ""}.<br><span style="color:var(--muted);font-size:14px">في حال الرغبة في تعديلها نأمل التواصل معنا لإعادة فتح الرابط.</span></div>`;
     $("sendbar").hidden = true; return;
