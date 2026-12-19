@@ -57,9 +57,14 @@ def _is_dg(path):
     return 'dgreview' in path or 'svc=dg' in path
 
 
-def _dg():
+def _is_fb(path):
+    """/api/fbreview (آراء على مستند، 2026-12-19) — يُخدَم من هنا أيضاً."""
+    return 'fbreview' in path or 'svc=fb' in path
+
+
+def _dg(mod='dgreview'):
     import importlib.util
-    spec = importlib.util.spec_from_file_location('dgreview', os.path.join(os.path.dirname(__file__), 'dgr', 'dgreview.py'))
+    spec = importlib.util.spec_from_file_location(mod, os.path.join(os.path.dirname(__file__), 'dgr', mod + '.py'))
     m = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(m)
     return m.handler
@@ -91,6 +96,8 @@ class handler(BaseHTTPRequestHandler):
 
     # ───────── المكتب ─────────
     def do_GET(self):
+        if _is_fb(self.path):
+            return _dg('fbreview').do_GET(self)
         if _is_dg(self.path):
             return _dg().do_GET(self)
         try:
@@ -116,6 +123,8 @@ class handler(BaseHTTPRequestHandler):
             return self._out(500, {'ok': False, 'error': str(e)[:200]})
 
     def do_POST(self):
+        if _is_fb(self.path):
+            return _dg('fbreview').do_POST(self)
         if _is_dg(self.path):
             return _dg().do_POST(self)
         try:
